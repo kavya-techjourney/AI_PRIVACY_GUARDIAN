@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #263238;
+}
+
+header {
+    background: #173b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h2 {
+    margin-bottom: 8px;
+}
+
+.container {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+    color: #173b63;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.upload-box {
+    padding: 30px;
+    border: 2px dashed #9aafc3;
+    border-radius: 12px;
+    background: #f8fbff;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.upload-btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.upload-btn:hover {
+    background: #1749b8;
+}
+
+.preview-container {
+    margin: 25px auto;
+}
+
+#preview {
+    display: none;
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 10px;
+    margin: auto;
+}
+
+button {
+    background: #15803d;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+    background: #11632f;
+}
+
+#status {
+    margin: 20px;
+    color: #555;
+}
+
+#resultSection {
+    display: none;
+    margin-top: 30px;
+    text-align: left;
+}
+
+#resultSection h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #173b63;
+}
+
+.result-item {
+    margin: 15px 0;
+}
+
+.result-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.progress {
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 10px;
+}
+
+#finalResult {
+    text-align: center;
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 10px;
+    background: #eaf3ff;
+    color: #173b63;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+}

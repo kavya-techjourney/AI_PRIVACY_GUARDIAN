@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Privacy Guardian</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TensorFlow and Teachable Machine libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>AI Image Detector</h2>
+        <p>Smart Image Classification System</p>
+    </header>
+
+    <main class="container">
+
+        <h1>Detect Sensitive Images</h1>
+
+        <p class="description">
+            Upload an image and let Artificial Intelligence
+            analyze its content.
+        </p>
+
+        <div class="upload-box">
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+                onchange="previewImage(event)"
+            >
+
+            <label for="imageInput" class="upload-btn">
+                Choose an Image
+            </label>
+
+            <div class="preview-container">
+                <img id="preview" alt="Image Preview">
+            </div>
+
+            <button id="predictBtn" onclick="predictImage()" disabled>
+                Analyze Image
+            </button>
+        </div>
+
+        <div id="status">Loading AI model...</div>
+
+        <section id="resultSection">
+            <h2>Detection Results</h2>
+            <div id="predictionResults"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AI-Based Sensitive Image Detection System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
